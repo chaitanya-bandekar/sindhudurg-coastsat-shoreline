@@ -1,0 +1,24 @@
+# Satellite images and CoastSat working files (large, re-downloadable)
+data/*/L5/
+data/*/L7/
+data/*/L8/
+data/*/L9/
+data/*/S2/
+data/*/jpg_files/
+data/*/review/*.jpg
+data/*/*.pkl
+
+# Raw time series: not tide-corrected yet, add back once corrected
+data/*/*_time_series_raw.csv
+
+# Google Earth screenshots (Google imagery, not mine to republish)
+site_selection/*.png
+
+# Private working notes (contains account details)
+log.md
+
+# Jupyter and system files
+.ipynb_checkpoints/
+__pycache__/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,41 @@
+n,jpg,date,sat,season,cloud_cover,verdict,reason
+1,1990-06-06-04-48-48_L5.jpg,06-06-1990,L5,monsoon,0,Good,
+2,1993-01-21-04-50-19_L5.jpg,21-01-1993,L5,dry,0,Good,
+3,1993-11-05-04-50-40_L5.jpg,05-11-1993,L5,dry,0,Good,
+4,1994-08-20-04-45-49_L5.jpg,20-08-1994,L5,monsoon,0.253,Bad,"shoreline is not continuous, has white pacthes because of cloudes"
+5,1997-09-29-05-01-25_L5.jpg,29-09-1997,L5,monsoon,0.017,Good,
+6,1998-03-24-05-05-20_L5.jpg,24-03-1998,L5,dry,0,Good,
+7,1998-08-31-05-07-16_L5.jpg,31-08-1998,L5,monsoon,0,Good,less Sand part
+8,1999-03-27-05-07-24_L5.jpg,27-03-1999,L5,dry,0,Good,
+9,2002-03-27-05-17-25_L7.jpg,27-03-2002,L7,dry,0.012,Good,
+10,2005-08-26-05-17-52_L7.jpg,26-08-2005,L7,monsoon,0,Good,L7 stripes; line follows edge between gaps
+11,2008-11-06-05-17-38_L7.jpg,06-11-2008,L7,dry,0,Good,
+12,2008-12-24-05-18-11_L7.jpg,24-12-2008,L7,dry,0,Good,
+13,2014-06-24-05-28-19_L8.jpg,24-06-2014,L8,monsoon,0.128,bad ,"hazy, broken shoreline in the middle, shoreline unable to capture because of clouds"
+14,2014-11-07-05-26-51_L7.jpg,07-11-2014,L7,dry,0,Good,L7 stripes; line follows edge between gaps
+15,2015-08-06-05-28-25_L7.jpg,06-08-2015,L7,monsoon,0,bad?,L7 stripes; line is following the edge but bit messy and broken
+16,2016-07-07-05-31-10_L7.jpg,07-07-2016,L7,monsoon,0.032,Good,"L7 stripes; line follows edge between gaps, No sand"
+17,2016-09-09-05-31-19_L7.jpg,09-09-2016,L7,monsoon,0.026,Good?,"L7 stripes; line follows edge between gaps , not showing sand "
+18,2017-02-24-05-28-30_L8.jpg,24-02-2017,L8,dry,0,Good,
+19,2018-02-27-05-28-20_L8.jpg,27-02-2018,L8,dry,0,Good,
+20,2018-08-18-05-43-07_S2.jpg,18-08-2018,S2,monsoon,0.238,bad,"hazy, not clearly visible bcause of white patches"
+21,2018-12-21-05-44-31_S2.jpg,21-12-2018,S2,dry,0,Good,
+22,2019-10-27-05-44-43_S2.jpg,27-10-2019,S2,dry,0.083,bad,heavy cloudes
+23,2019-11-13-05-28-58_L8.jpg,13-11-2019,L8,dry,0,good,
+24,2020-06-08-05-44-42_S2.jpg,08-06-2020,S2,monsoon,0.041,good?,"one end of seashore is not visible, because of cloud"
+25,2020-09-16-05-44-41_S2.jpg,16-09-2020,S2,monsoon,0.14,bad,"heavy clouds, mostly white part"
+26,2020-09-28-05-28-55_L8.jpg,28-09-2020,L8,monsoon,0.045,Good,
+27,2022-02-14-05-28-49_L9.jpg,14-02-2022,L9,dry,0,Good,
+28,2022-02-22-05-28-38_L8.jpg,22-02-2022,L8,dry,0,Good,
+29,2022-03-15-05-44-43_S2.jpg,15-03-2022,S2,dry,0,Good,
+30,2022-09-02-05-29-08_L8.jpg,02-09-2022,L8,monsoon,0.1,Good?,cloudy
+31,2022-09-26-05-28-58_L9.jpg,26-09-2022,L9,monsoon,0.028,Good?,
+32,2023-02-18-05-44-36_S2.jpg,18-02-2023,S2,dry,0,Good,
+33,2023-04-06-05-28-33_L9.jpg,06-04-2023,L9,dry,0.001,Good,
+34,2023-12-02-05-28-54_L9.jpg,02-12-2023,L9,dry,0.001,Good?,not full seashore visible
+35,2024-09-15-05-28-27_L9.jpg,15-09-2024,L9,monsoon,0.029,Good,
+36,2025-03-10-05-28-40_L9.jpg,10-03-2025,L9,dry,0,Good,
+37,2025-06-06-05-28-06_L8.jpg,06-06-2025,L8,monsoon,0,Good,
+38,2025-09-10-05-44-38_S2.jpg,10-09-2025,S2,monsoon,0,Good,
+39,2026-06-01-05-27-53_L9.jpg,01-06-2026,L9,monsoon,0,Good,
+40,2026-06-17-05-27-58_L9.jpg,17-06-2026,L9,monsoon,0,Good,
