@@ -71,4 +71,4 @@ I also used Google Earth Engine, Landsat (USGS/NASA), Sentinel 2 (ESA Copernicus
 
 ## AI assistance
 
-I used Claude (Anthropic) as a mentor while learning CoastSat. It explained each step, helped me fix errors, and drafted parts of the notebooks and this README. I ran every step myself, chose the beaches from my own screening and local knowledge, and checked the traced shorelines myself.
+I used Claude (Anthropic) as a tutor while learning CoastSat; I ran all steps, chose the sites and checked the results myself.
